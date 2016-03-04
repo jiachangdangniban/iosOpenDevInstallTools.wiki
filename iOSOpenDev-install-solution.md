@@ -22,8 +22,7 @@ attention:
 before to download ldid,there has some problem
 
 1).default ldid folder NOT include OpenSSL folder ,but make.sh file has "#include "statement so you need to download this attachment and open it
-
-http://dl.download.csdn.net/down11/20151228/1fc7f6cd1e708ddc2a66681c99bfa1f9.zip?response-content-disposition=attachment%3Bfilename%3DiosOpenDev安装附件-新.zip&OSSAccessKeyId=9q6nvzoJGowBj4q1&Expires=1457067723&Signature=F12uvVMffURjn74G9vjfbaH%2BFdQ%3D
+https://github.com/535064094/iosOpenDevInstallTools
 
 in attachment,there has an folder which name is openssl , copy it to ldid folder
 
