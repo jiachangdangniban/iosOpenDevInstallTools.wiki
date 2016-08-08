@@ -17,43 +17,53 @@ here is the complete solution
 
 2.open terminal and input **sudo port -v self update** for update
 
-3.install DPKG,input this in terminal sudo port -f install dpkg
+3.install DPKG,input this in terminal **sudo port -f install dpkg**
 
-4.install Theos , check this: http://iphonedevwiki.net/index.php/Theos/Setup I recommend to install on /opt/theos,it's official recommend location too
+4.Install other tools:
+a. Open terminal
+b. install Theos , check this: **http://iphonedevwiki.net/index.php/Theos/Setup**
+ I recommend to install on /opt/theos,it's official recommend location too
 
-when you were install , don't execute official git statement /* don't USE THIS Using git: git clone git://github.com/DHowett/theos.git $THEOS Alternatively, you can use svn, if you prefer: svn co http://svn.howett.net/svn/theos/trunk $THEOS */ but try this git clone -b stableversion https://github.com/haorenqq/theos/ $THEOS
+But when installing , don't execute official git statement  /* _DONT USE THIS git: git clone git://github.com/DHowett/theos.git $THEOS_
+_Alternatively, you can use svn, if you prefer: **svn co http://svn.howett.net/svn/theos/trunk $THEOS/** _ */
 
-it's a branch by "逍遥笛子" because the latest theos version not support iosOpendev(losing file),so you need to git this theos for install
+but try this **git clone -b stableversion https://github.com/haorenqq/theos/ $THEOS**
 
-attention:
+(it's a branch by "逍遥笛子" because the latest theos version not support iosOpendev(losing file),so you need to git this theos for install)
 
-before to download ldid,there has some problem
+c.Build ldid:
+*  Download **git clone git://git.saurik.com/ldid.git**
+*  **cd ldid**
+*  **git submodule update --init**
 
-1).default ldid folder NOT include OpenSSL folder ,but make.sh file has "#include "statement so you need to download this attachment and open it
-https://github.com/535064094/iosOpenDevInstallTools
+* default ldid folder NOT include OpenSSL folder ,but make.sh file has "#include "statement so you need to download this attachment and open it
+**https://github.com/535064094/iosOpenDevInstallTools**
 
 in attachment,there has an folder which name is openssl , copy it to ldid folder
 
-2). make.sh file is specify a version of Xcode,so when you input "./make.sh" on the terminal ,it will report error. solution is open make.sh,find out those line
+*  make.sh file is specify a version of Xcode,so when you input "./make.sh" on the terminal ,it will report error. solution is open make.sh,find out those line
 
-sudo xcode-select --switch /Applications/Xcode5***.app
+ **sudo xcode-select --switch /Applications/Xcode5***.app**
 
 and clear The number after the Xcode.app,just like this
 
-sudo xcode-select --switch /Applications/Xcode.app (change to you Xcode name in Applications folder)
+**sudo xcode-select --switch /Applications/Xcode.app** (change to you Xcode name in Applications folder)
 
 or you can use attachment make.sh to replace the same file on the ldid folder
 
-5.open attachment folder, and open Specifications folder, it should has 8 files there has four files begin with name iPhoneOS , put those files to
+*  **./make.sh**
+*  **cp -f ./out/ldid $THEOS/bin/ldid**
 
-/Applications/Xcode/Content/Developer/Platforms/IphoneOS.platform/Developer/Library/Xcode/Specifications (if there not have the folder,just create a folder)
+d. open attachment folder, and open Specifications folder, it should has 8 files there has four files begin with name **iPhoneOS** , put those files to
 
-and the other four files begin with name ，iPhone Simulator,put those files to /Applications/Xcode/Content/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Specifications (if there not have the folder,just create a folder)
+**/Applications/Xcode/Content/Developer/Platforms/IphoneOS.platform/Developer/Library/Xcode/Specifications** (if there not have the folder,just create a folder)
 
-after that,create a folder name usr ,and create a folder name bin in usr put the usr folder to /Applications/Xcode/Content/Developer/Platforms/iPhoneSimulator.platform/Developer/
+and the other four files begin with name ，**iPhone Simulator**,put those files to **/Applications/Xcode/Content/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Specifications** (if there not have the folder,just create a folder)
 
-after you create,there should had path like this: /Applications/Xcode/Content/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin
+create a folder name usr ,and create a folder name bin in usr put the usr folder to **/Applications/Xcode/Content/Developer/Platforms/iPhoneSimulator.platform/Developer/**
+
+after that ,there should had path like this: **/Applications/Xcode/Content/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin**
 
 The other error you could check this page: https://github.com/kokoabim/iOSOpenDev/wiki/Troubleshoot
 
-6.after that,you could start to install iOSOpenDev.pkg good luck!
+6.you could start to install iOSOpenDev.pkg good luck!
