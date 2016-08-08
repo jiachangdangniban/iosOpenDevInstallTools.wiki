@@ -15,7 +15,7 @@ here is the complete solution
 
 1.You need to install MacPorts from the http://www.macports.org/install.php,choose you OS X Version to Download Wait for the install finish
 
-2.open terminal and input sudo port -v self update for update
+2.open terminal and input **sudo port -v self update** for update
 
 3.install DPKG,input this in terminal sudo port -f install dpkg
 
