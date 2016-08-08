@@ -1,12 +1,9 @@
 Welcome to the iosOpenDevInstallTools wiki!
 http://blog.csdn.net/u013583789/article/details/50396747 Chinese Version
 
-Thanks for ashish1405,He write a new install wiki in https://gist.github.com/ashish1405/8744a1cf9d3d78af3a75559042f7eb54
+Thanks for ashish1405,He write a more readable install documents in https://gist.github.com/ashish1405/8744a1cf9d3d78af3a75559042f7eb54
 There are few minor changes though in my steps,so you guys could check his wiki:)
 
-
-
-Warning:the documents has a few minor error now, before he's(@ashish1405) agree, I will update this page , you could take look his first
 
 
 before:my english not well ,however,I'll try to clearly show the solution of how to install iOSOpenDev on Mac OS X 11 and Xcode 7
