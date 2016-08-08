@@ -7,6 +7,8 @@ There are few minor changes though in my steps,so you guys could check his wiki:
 
 
 Warning:the documents has a few minor error now, before he's(@ashish1405) agree, I will update this page , you could take look his first
+
+
 before:my english not well ,however,I'll try to clearly show the solution of how to install iOSOpenDev on Mac OS X 11 and Xcode 7
 
 here is the complete solution
