@@ -1,8 +1,9 @@
 Welcome to the iosOpenDevInstallTools wiki!
 http://blog.csdn.net/u013583789/article/details/50396747 Chinese Version
 
-Thanks for ashish1405,He write a more readable install documents in https://gist.github.com/ashish1405/8744a1cf9d3d78af3a75559042f7eb54
-There are few minor changes though in my steps,so you guys could check his wiki:)
+Thanks for ashish1405,He write a more readable install documents in ：)
+https://gist.github.com/ashish1405/8744a1cf9d3d78af3a75559042f7eb54
+
 
 
 
