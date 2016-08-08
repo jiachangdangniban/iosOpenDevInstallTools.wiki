@@ -1,5 +1,5 @@
 
-Thanks for @ashish1405 , he write a more readable install documents in ：)
+Thanks for @ashish1405 , he wrote a more readable install documents in ：)
 https://gist.github.com/ashish1405/8744a1cf9d3d78af3a75559042f7eb54
 
 ## Welcome to the iosOpenDevInstallTools wiki!
